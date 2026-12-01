@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="be">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="preload"
+      href="./assets/fonts/Podcast.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+    <title>Home</title>
+    <script
+      type="module"
+      crossorigin=""
+      src="./js/app.min.js?v=1790588809598"
+    ></script>
+    <link
+      rel="stylesheet"
+      crossorigin=""
+      href="./css/app.min.css?v=1790588809598"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header data-fls-header="" class="header">
+        <div class="header__container">
+          <div class="header__body">
+            <div class="header__logo">NeWSky</div>
+            <div class="header__menu menu">
+              <nav class="menu__body">
+                <ul class="menu__list">
+                  <li class="menu__item">
+                    <a href="services" class="menu__link">Services</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="work" class="menu__link">Work</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="about" class="menu__link">About</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="blog" class="menu__link">Blog</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="pricing" class="menu__link">Pricing</a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+            <!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+            <div class="header__block">
+              <button
+                type="button"
+                data-fls-menu=""
+                class="menu__icon icon-menu"
+              >
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="page">
+        <div data-fls-index="" class="index">
+          <!-- hero -->
+          <section class="index__hero hero start">
+            <figure class="hero__image">
+              <picture>
+                <source
+                  media="(max-width: 600px)"
+                  srcset="./assets/img/index-hero/background(index)-600.webp"
+                  type="image/webp"
+                />
+                <source
+                  media="(max-width: 1200px)"
+                  srcset="./assets/img/index-hero/background(index)-1200.webp"
+                  type="image/webp"
+                />
+                <img
+                  class="hero__img"
+                  alt="Image"
+                  src="./assets/img/index-hero/background(index).webp"
+                />
+              </picture>
+            </figure>
+            <div class="hero__container">
+              <h1 class="hero__title">
+                Мы вітаем вас на нашым сайце
+                <br />
+                NewSky-Telegraph
+              </h1>
+              <div class="hero__text">
+                <p>
+                  У вас калі-небудзь узнікалі пытаньні, на якія вельмі складана
+                  знайсьці адказы?
+                </p>
+                <p>
+                  Тут, на гэтым сайце, мы паспрабуем адказаць на некаторыя зь
+                  іх.
+                </p>
+              </div>
+            </div>
+          </section>
+          <h2 class="articless-all__title-all">Нашы артыкулы для вас</h2>
+          <!-- ether-articles -->
+          <section class="index__articless articless">
+            <div class="articless__container">
+              <h3 class="articless__title articless__title_one">Этэр</h3>
+              <div class="articless__content">
+                <!-- ether -->
+                <article data-fls-article="" class="article">
+                  <a href="ether" class="article__image-link">
+                    <lable class="article__lable">этэр</lable>
+                    <!-- <picture>
+                      <source
+                        media="(max-width: 600px)"
+                        srcset="./assets/img/index-article/ether-600.webp"
+                        type="image/webp"
+                      />
+                      <source
+                        media="(max-width: 1200px)"
+                        srcset="./assets/img/index-article/ether-1200.webp"
+                        type="image/webp"
+                      />
+                      <img
+                        class="article__image"
+                        alt="Image"
+                        src="./assets/img/index-article/ether.webp"
+                      />
+                    </picture> -->
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/index-article/ether.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="ether" class="article__link"></a>
+                    <time datetime="10-07-25" class="article__data"
+                      >10 ліпеня 2025</time
+                    >
+                    <h4 class="article__title">Этэр</h4>
+                    <div class="article__text">
+                      <p>
+                        Навукоўцы адмовіліся ад эфіру, замяніўшы яго тэрмінам
+                        «прастора», аднак гэта ў корані няверна. Прыбраўшы тое,
+                        без чаго не можа існаваць Сусьвет, яны пакінулі шмат
+                        пытаньняў, на якія адказаць не могуць.
+                      </p>
+                    </div>
+                  </div>
+                  <div data-fls-buttonlink="" class="buttonlink">
+                    чытаць усё
+                  </div>
+                </article>
+                <!-- time -->
+                <article data-fls-article="" class="article">
+                  <a href="time" class="article__image-link">
+                    <lable class="article__lable">этэр</lable>
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/index-article/time.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="time" class="article__link"></a>
+                    <time datetime="15-08-25" class="article__data"
+                      >15 жніўня 2025</time
+                    >
+                    <h4 class="article__title">Час</h4>
+                    <div class="article__text">
+                      <p>
+                        ...Пакуль вы ня ўвайшлі ў гэтыя дзьверы — за імі
+                        будучыня. Увайшлі ў пакой — там сучаснасьць. Выйшлі і
+                        зачынілі дзьверы — цяпер там мінулае...
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    data-fls-buttonlink=""
+                    class="article__buttonlink buttonlink"
+                  >
+                    чытаць усё
+                  </div>
+                </article>
+                <!-- mechanisms -->
+                <article data-fls-article="" class="article">
+                  <a href="mechanisms" class="article__image-link">
+                    <lable class="article__lable">этэр</lable>
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/index-article/mechanisms.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="mechanisms" class="article__link"></a>
+                    <time datetime="23-09-25" class="article__data"
+                      >23 верасьня 2025</time
+                    >
+                    <h4 class="article__title">Механізмы</h4>
+                    <div class="article__text">
+                      <p>
+                        Механізмы, якія маглі быць створаны на аснове ведаў аб
+                        эфіры. Адным з такіх прылад, на маю думку, зьяўляецца
+                        НЛА.
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    data-fls-buttonlink=""
+                    class="article__buttonlink buttonlink"
+                  >
+                    чытаць усё
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+          <!-- secrets-articles -->
+          <section class="index__articless articless articless__two--">
+            <div class="articless__container">
+              <h3 class="articless__title articless__title_two">
+                Таямніцы Старажытнага Сьвету
+              </h3>
+              <div class="article-slider__container">
+                <div class="article-slider__arrows">
+                  <button
+                    type="button"
+                    class="article-slider__arrow article-slider__arrow_left swiper-button-prev"
+                  ></button>
+                </div>
+                <!-- Оболонка слайдера -->
+                <div data-fls-slider="" class="article-slider__slider swiper">
+                  <!-- Частина слайдера, що рухається -->
+                  <div class="article-slider__wrapper swiper-wrapper">
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- аtlantis -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="atlantis" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            src="./assets/img/index-article/%D0%B0tlantis.jpg"
+                            alt="Image"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="atlantis" class="article-slider__link"></a>
+                          <time datetime="12-10-25" class="article-slider__data"
+                            >12 кастрычніка 2025</time
+                          >
+                          <h4 class="article-slider__title">Атлантыда</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              Многае з таго, што напісана ў гэтым артыкуле,
+                              здасца неверагодным. Аднак гэта ўсяго толькі пазл,
+                              які сышоўся ў такую ​​дзіўную і загадкавую карціну
+                              Старажытнага Сьвету.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- legends -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="legends" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/legendstwo/olympus.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="legends" class="article-slider__link"></a>
+                          <time datetime="21-11-25" class="article-slider__data"
+                            >21 лістапада 2025</time
+                          >
+                          <h4 class="article-slider__title">Легенды і міфы</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              Спрабуючы знайсьці хоць якую-небудзь інфармацыю,
+                              якая пацьвярджае маю гіпотэзу аб Атлантыдзе, я
+                              зьвярнуўся да міфаў і легенд Старажытнага Сьвету.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- legends-two -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="legendstwo" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/legendstwo/rome.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="legendstwo" class="article-slider__link"></a>
+                          <time datetime="8-12-25" class="article__data"
+                            >8 сьнежня 2025</time
+                          >
+                          <h4 class="article-slider__title">
+                            Легенды і міты (II)
+                          </h4>
+                          <div class="article-slider__text">
+                            <p>
+                              У першай частцы «Легендаў і мітаў Старажытнага
+                              сьвету» мы разглядалі рымскага бога Сатурна, які,
+                              на маю думку, адыграў істотную ролю ў мінулым. У
+                              гэтым жа артыкуле мне хацелася б пагаварыць пра
+                              іншага жыхара Алімпу — Юпітэра.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- tesla -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="tesla" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/index-article/tesla.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="tesla" class="article-slider__link"></a>
+                          <time datetime="15-01-26" class="article-slider__data"
+                            >15 студзеня 2026</time
+                          >
+                          <h4 class="article-slider__title">Нікола Тэсла</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              Навукоўца паказваў напраўду дзівосныя рэчы з
+                              электрычнасьцю, за што Марк Твэн назваў яго
+                              «валадаром маланак». Ён вылучаў уласную тэорыю
+                              існаваньня этэру. Яму належыць мноства патэнтаў на
+                              вынаходкі, шмат якія зь якіх здаюцца фантастыкай
+                              нават у наш час.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- prophets -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="prophet" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/prophet/john.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="prophet" class="article-slider__link"></a>
+                          <time datetime="10-02-26" class="article-slider__data"
+                            >10 лютага 2026</time
+                          >
+                          <h4 class="article-slider__title">Прарокі</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              "А ты, дзіця, назавешся прарокам Усявышняга, бо
+                              ідзеш перад абліччам Госпада — падрыхтаваць шляхі
+                              Яму". (Лк.1:76)
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- mountains -->
+                      <article data-fls-article="" class="article">
+                        <a href="mountains" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/atlantis/olympus.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="mountains" class="article-slider__link"></a>
+                          <time datetime="17-03-26" class="article-slider__data"
+                            >17 сакавіка 2026</time
+                          >
+                          <h4 class="article-slider__title">Горы</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              Давайце зараз надамо адмысловую ўвагу гарам, якія
+                              чамусьці вельмі часта фігуруюць у Бібліі і ў
+                              легендах Старажытнага сьвету.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- battle of Kurukshetra -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="battle" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/index-article/battle.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="battle" class="article-slider__link"></a>
+                          <time datetime="03-04-26" class="article-slider__data"
+                            >3 красавіка 2026</time
+                          >
+                          <h4 class="article-slider__title">Бітва</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              У гэтым артыкуле мне хацелася б пагаварыць пра
+                              Бітву на полі Курукшэтры, апісаную ў
+                              «Магабгараце».
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- apocalypse of the ancient World -->
+                      <article data-fls-article="" class="article-slider">
+                        <a href="apocalypse" class="article-slider__image-link">
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/index-article/apocalypse.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="apocalypse" class="article-slider__link"></a>
+                          <time datetime="23-05-26" class="article-slider__data"
+                            >23 траўня 2026</time
+                          >
+                          <h4 class="article-slider__title">Апакаліпсіс</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              У папярэдніх артыкулах я спрабаваў дэталёва
+                              разабрацца ў падзеях, якія адбыліся вельмі даўно.
+                              Тут жа я паспрабую ўявіць, як яны маглі адбывацца.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        ></div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- the ancient world after the apocalypse -->
+                      <article data-fls-article="" class="article-slider">
+                        <a
+                          href="postapocalypse"
+                          class="article-slider__image-link"
+                        >
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/index-article/postapocalypse.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a href="postapocalypse" class="article__link"></a>
+                          <time datetime="25-06-26" class="article-slider__data"
+                            >25 чэрвеня 2026</time
+                          >
+                          <h4 class="article-slider__title">Постапакаліпс</h4>
+                          <div class="article-slider__text">
+                            <p>
+                              У сваім папярэднім артыкуле я пісаў, як магла
+                              выглядаць катастрофа, якая, на маю думку, адбылася
+                              ў вельмі даўнія часы. Тутака ж я паспрабую
+                              апісаць, як выглядаў Старажытны сьвет ужо пасьля
+                              Апакаліпсісу.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                    <!-- Слайд -->
+                    <div class="article-sliders__slide swiper-slide">
+                      <!-- the ancient world after the apocalypse II -->
+                      <article data-fls-article="" class="article-slider">
+                        <a
+                          href="postapocalypsetwo"
+                          class="article-slider__image-link"
+                        >
+                          <lable class="article-slider__lable"
+                            >Таямніцы Старажытнага Сьвету</lable
+                          >
+                          <img
+                            class="article-slider__image"
+                            alt="Image"
+                            src="./assets/img/index-article/postapocalypse2.webp"
+                          />
+                        </a>
+                        <div class="article-slider__text-box">
+                          <a
+                            href="postapocalypsetwo"
+                            class="article-slider__link"
+                          ></a>
+                          <time datetime="21-07-26" class="article-slider__data"
+                            >21 ліпеня 2026</time
+                          >
+                          <h4 class="article-slider__title">
+                            Постапакаліпс(II)
+                          </h4>
+                          <div class="article-slider__text">
+                            <p>
+                              УВАГА!!!
+                              <br />
+                              У гэтым артыкуле гаворка пойдзе пра Савецкі Саюз,
+                              а таксама пра глыбокую містычную, я б нават
+                              сказаў, сакральную ідэю, якая ляжыць у яго аснове.
+                              Усім аматарам гэтай краіны я настойліва не
+                              рэкамендую чытаць гэты артыкул.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          data-fls-buttonlink=""
+                          class="article-slider__buttonlink buttonlink"
+                        >
+                          чытаць ўсё
+                        </div>
+                      </article>
+                    </div>
+                  </div>
+                  <!-- Якщо потрібна пагінація -->
+                  <div class="swiper-pagination"></div>
+                  <!-- Якщо потрібна навігація (ліворуч/праворуч) -->
+                  <!-- Якщо потрібен скролбар -->
+                  <div class="swiper-scrollbar"></div>
+                </div>
+                <div class="article-slider__arrows">
+                  <button
+                    type="button"
+                    class="article-slider__arrow article-slider__arrow_right swiper-button-next"
+                  ></button>
+                </div>
+              </div>
+              <div class="article-slider__point-block">
+                <div class="article-slider__point">
+                  <span></span>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- riddles-articles -->
+          <section class="index__articless articles articless__three">
+            <div class="articless__container">
+              <h3 class="articless__title articless__title_three">
+                Мае разгадкі Настрадамуса
+              </h3>
+              <div class="articless__content">
+                <!-- riddles -->
+                <article data-fls-article="" class="article">
+                  <a href="nostradamus" class="article__image-link">
+                    <lable class="article__lable"
+                      >Мае разгадкі Настрадамуса</lable
+                    >
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/nostradamus/nostradamus.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="nostradamus" class="article__link"></a>
+                    <time datetime="25-08-26" class="article__data"
+                      >25 жніўня 2026</time
+                    >
+                    <h4 class="article__title">Настрадамус</h4>
+                    <div class="article__text">
+                      <p>
+                        На працягу многіх гадоў я спрабаваў разгадаць загадку,
+                        якую пакінуў для нас знакаміты прадказальнік — Мішэль
+                        Настрадамус. Тут у сваіх артыкулах я паспрабую
+                        пазнаёміць вас з тым, што ў мяне атрымалася.
+                      </p>
+                    </div>
+                  </div>
+                  <div data-fls-buttonlink="" class="buttonlink">
+                    <a href="nostrudamus" class="buttonlink__link"
+                      >чытаць ўсё</a
+                    >
+                  </div>
+                </article>
+                <!-- riddles-one -->
+                <article data-fls-article="" class="article">
+                  <a href="nostradamusone" class="article__image-link">
+                    <lable class="article__lable"
+                      >Мае разгадкі Настрадамуса</lable
+                    >
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/nostradamusone/boxnstt.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="nostradamusone" class="article__link"></a>
+                    <time datetime="15-09-26" class="article__data"
+                      >15 верасьня 2026</time
+                    >
+                    <h4 class="article__title">
+                      Настрадамус
+                      <br />
+                      (часка I)
+                    </h4>
+                    <div class="article__text">
+                      <p>
+                        Вітаю ўсіх, хто цікавіцца таямніцай, якую пакінуў для
+                        нас знакаміты прадказальнік Мішэль Настрадамус. У гэтым
+                        артыкуле я пазнаёмлю вас зь першай часткай маёй
+                        расшыфроўкі ягонага пасланьня.
+                      </p>
+                    </div>
+                  </div>
+                  <div data-fls-buttonlink="" class="buttonlink">
+                    чытаць ўсё
+                  </div>
+                </article>
+                <!-- riddles-two -->
+                <article data-fls-article="" class="article">
+                  <a href="nostradamustwo" class="article__image-link">
+                    <lable class="article__lable"
+                      >Мае разгадкі Настрадамуса</lable
+                    >
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/nostradamustwo/doornst.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="nostradamustwo" class="article__link"></a>
+                    <time datetime="25-09-26" class="article__data"
+                      >25 верасьня 2026</time
+                    >
+                    <h4 class="article__title">
+                      Настрадамус
+                      <br />
+                      (частка II)
+                    </h4>
+                    <div class="article__text">
+                      <p>
+                        Вітаю ўсіх, хто вырашыў далучыцца да маіх спробаў
+                        адкрыць таямніцу, якую пакінуў для нас знакаміты
+                        прадказальнік Мішэль Настрадамус у лісьце Генрыху II. У
+                        гэтым артыкуле я пазнаёмлю вас з другой часткай маёй
+                        расшыфроўкі ягонага пасланьня.
+                      </p>
+                    </div>
+                  </div>
+                  <div data-fls-buttonlink="" class="buttonlink">
+                    чытаць ўсё
+                  </div>
+                </article>
+                <!-- riddles-three -->
+                <article data-fls-article="" class="article">
+                  <a href="nostrudamus" class="article__image-link">
+                    <lable class="article__lable"
+                      >Мои разгадки Нострадамуса</lable
+                    >
+                    <img
+                      class="article__image"
+                      alt="Image"
+                      src="./assets/img/index-article/riddles3.webp"
+                    />
+                  </a>
+                  <div class="article__text-box">
+                    <a href="#" class="article__link"></a>
+                    <time datetime="23-09-23" class="article__data"
+                      >23rd sep 2023</time
+                    >
+                    <h4 class="article__title">
+                      Мои расшифровки Нострадамуса. Часть II (код)
+                    </h4>
+                    <div class="article__text">
+                      <p>
+                        Здесь мне сразу хочется сказать, что в расшифровке
+                        второй части письма Нострадамуса Генриху II, был
+                        совершён грандиозный прорыв.
+                      </p>
+                    </div>
+                  </div>
+                  <div data-fls-buttonlink="" class="buttonlink">
+                    читать всё
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="articles__container">
+          <div class="articles__content"></div>
+        </div>
+      </main>
+      <footer data-fls-footer="" class="footer">
+        <div class="footer__container">
+          <div class="footer__body">
+            <div class="footer__content">
+              <div class="footer__logo">
+                <a
+                  href=""
+                  data-fls-scrollto-header=""
+                  data-fls-scrollto=".start"
+                  class="footer__link-logo"
+                  >NewSky</a
+                >
+              </div>
+              <div class="footer__contact">
+                <a href="#" class="footer__contact-link">Нашы кантакты</a>
+              </div>
+              <div class="footer__about-us">
+                <a href="#" class="footer__about-us-link">Пра нас</a>
+              </div>
+              <div class="footer__button">
+                <a
+                  href=""
+                  data-fls-scrollto-header=""
+                  data-fls-scrollto=".start"
+                  class="footer__button-link"
+                  >Дагары</a
+                >
+              </div>
+            </div>
+            <div class="footer__copy">© 2026 NewSky-Telegrahp</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
